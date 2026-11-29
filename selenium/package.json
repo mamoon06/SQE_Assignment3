@@ -1,0 +1,7 @@
+{
+  "name": "sms-selenium-tests",
+  "version": "1.0.0",
+  "description": "Selenium WebDriver (JavaScript) tests for the Student Management System",
+  "scripts": { "test": "node sms.test.js" },
+  "dependencies": { "selenium-webdriver": "^4.25.0" }
+}
