@@ -1,0 +1,33 @@
+[
+  {
+    "id": "TC-SEL-01",
+    "title": "Valid admin login redirects to admin dashboard",
+    "status": "PASS"
+  },
+  {
+    "id": "TC-SEL-02",
+    "title": "Invalid password shows error and stays on login",
+    "status": "FAIL",
+    "error": "Waiting until element is visible\nWait timed out after 3097ms"
+  },
+  {
+    "id": "TC-SEL-03",
+    "title": "Empty credentials are rejected",
+    "status": "PASS"
+  },
+  {
+    "id": "TC-SEL-04",
+    "title": "Unauthenticated access to /admin/dashboard redirects to login",
+    "status": "PASS"
+  },
+  {
+    "id": "TC-SEL-05",
+    "title": "Normal user lands on user dashboard and cannot open admin pages",
+    "status": "PASS"
+  },
+  {
+    "id": "TC-SEL-06",
+    "title": "Logout ends the session",
+    "status": "PASS"
+  }
+]

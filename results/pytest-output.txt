@@ -1,0 +1,31 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /opt/hostedtoolcache/Python/3.12.16/x64/bin/python
+cachedir: .pytest_cache
+rootdir: /home/runner/work/SQE_Assignment3/SQE_Assignment3
+collecting ... collected 17 items
+
+tests/test_update_grade_whitebox.py::test_wb01_non_admin_forbidden PASSED [  5%]
+tests/test_update_grade_whitebox.py::test_grade_paths[95-A+] PASSED      [ 11%]
+tests/test_update_grade_whitebox.py::test_grade_paths[85-A] PASSED       [ 17%]
+tests/test_update_grade_whitebox.py::test_grade_paths[75-B] PASSED       [ 23%]
+tests/test_update_grade_whitebox.py::test_grade_paths[65-C] PASSED       [ 29%]
+tests/test_update_grade_whitebox.py::test_grade_paths[55-D] PASSED       [ 35%]
+tests/test_update_grade_whitebox.py::test_grade_paths[30-F] PASSED       [ 41%]
+tests/test_update_grade_whitebox.py::test_grade_paths[90-A+] PASSED      [ 47%]
+tests/test_update_grade_whitebox.py::test_grade_paths[89.99-A] PASSED    [ 52%]
+tests/test_update_grade_whitebox.py::test_grade_paths[50-D] PASSED       [ 58%]
+tests/test_update_grade_whitebox.py::test_grade_paths[49.99-F] PASSED    [ 64%]
+tests/test_update_grade_whitebox.py::test_wb08_db_failure_returns_500 PASSED [ 70%]
+tests/test_update_grade_whitebox.py::test_wb11_non_numeric_marks XFAIL   [ 76%]
+tests/test_update_grade_whitebox.py::test_wb12_missing_body XFAIL (D...) [ 82%]
+tests/test_update_grade_whitebox.py::test_wb13_out_of_range[150] XFAIL   [ 88%]
+tests/test_update_grade_whitebox.py::test_wb13_out_of_range[-10] XFAIL   [ 94%]
+tests/test_update_grade_whitebox.py::test_wb14_nonexistent_grade XFAIL   [100%]
+
+=========================== short test summary info ============================
+XFAIL tests/test_update_grade_whitebox.py::test_wb11_non_numeric_marks - DEFECT: float() outside try -> HTML 500
+XFAIL tests/test_update_grade_whitebox.py::test_wb12_missing_body - DEFECT: missing JSON body -> AttributeError
+XFAIL tests/test_update_grade_whitebox.py::test_wb13_out_of_range[150] - DEFECT: no range validation (0-100)
+XFAIL tests/test_update_grade_whitebox.py::test_wb13_out_of_range[-10] - DEFECT: no range validation (0-100)
+XFAIL tests/test_update_grade_whitebox.py::test_wb14_nonexistent_grade - DEFECT: nonexistent grade id returns 200
+======================== 12 passed, 5 xfailed in 0.43s =========================

@@ -1,0 +1,16 @@
+[2026-11-29T18:37:11.781Z] Setup: register admin_test -> HTTP 200
+[2026-11-29T18:37:11.890Z] Setup: register user_test -> HTTP 200
+[2026-11-29T18:37:13.792Z] START TC-SEL-01 - Valid admin login redirects to admin dashboard
+[2026-11-29T18:37:14.476Z] PASS  TC-SEL-01
+[2026-11-29T18:37:14.984Z] START TC-SEL-02 - Invalid password shows error and stays on login
+[2026-11-29T18:37:18.417Z] FAIL  TC-SEL-02: Waiting until element is visible
+Wait timed out after 3097ms
+[2026-11-29T18:37:19.063Z] START TC-SEL-03 - Empty credentials are rejected
+[2026-11-29T18:37:19.799Z] PASS  TC-SEL-03
+[2026-11-29T18:37:20.451Z] START TC-SEL-04 - Unauthenticated access to /admin/dashboard redirects to login
+[2026-11-29T18:37:20.601Z] PASS  TC-SEL-04
+[2026-11-29T18:37:21.276Z] START TC-SEL-05 - Normal user lands on user dashboard and cannot open admin pages
+[2026-11-29T18:37:21.921Z] PASS  TC-SEL-05
+[2026-11-29T18:37:22.564Z] START TC-SEL-06 - Logout ends the session
+[2026-11-29T18:37:23.383Z] PASS  TC-SEL-06
+[2026-11-29T18:37:23.688Z] SUMMARY: 5/6 passed
