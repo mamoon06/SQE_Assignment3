@@ -2,27 +2,6 @@
 
 Software testing and quality engineering deliverables for the **Student Management System** (Python Flask + SQLite web application).
 
----
-
-## Repository Structure
-
-```text
-SQE_Assignment3/
-├── Student-Management-System/      # Application Under Test (Flask + SQLite + HTML/JS)
-├── Documentation/                  # Word / Google Docs ready documentation
-│   ├── Task1_Test_Scenarios_and_BlackBox_Testing.md
-│   ├── Task3_Test_Execution_and_Defect_Report.md
-│   └── Task5_Postman_API_Testing.md
-├── Postman/                        # Exported Postman collection & execution results
-│   ├── Student_Management_System.postman_collection.json
-│   └── Postman_Execution_Results.json
-├── Screenshots/                    # Browser execution & defect screenshots (Task 3)
-├── SQE_Assignment3_Repo_Assessment.md
-└── README.md
-```
-
----
-
 ## Setup & Local Execution Instructions
 
 ### 1. Prerequisites
@@ -37,8 +16,6 @@ python -m venv .venv
 .venv\Scripts\activate
 pip install Flask==3.1.2 flask-cors==6.0.1 Werkzeug==3.1.4
 ```
-
-*(Note: On Linux/Mac use `source .venv/bin/activate`. `gunicorn` in `Student-Management-System/requirements.txt` is only needed for Unix/Render production deployment.)*
 
 ### 3. Start the Flask Application
 ```powershell
